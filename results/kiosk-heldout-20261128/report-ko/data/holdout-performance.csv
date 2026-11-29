@@ -1,0 +1,5 @@
+domain,name_ko,eligible_photos,tested,vlm_ref_correct,vlm_ref_accuracy,teacher_ref_correct,teacher_ref_accuracy,paired_output_matches,paired_output_match_rate,valid_class_outputs,inference_errors,balanced_accuracy_supported_classes,macro_f1_supported_classes,generation_p50_s,generation_p95_s
+eye,안구,32,32,,,,,18,0.5625,32,0,,,0.443,0.5755
+scalp,두피,1252,150,93,0.62,111,0.74,97,0.6466666666666666,150,0,0.62,0.6160821109202238,0.3955,0.4321
+face,얼굴,400,50,42,0.84,46,0.92,42,0.84,50,0,0.8400000000000001,0.8404983473175693,0.7253,0.7833
+skin,피부,700,80,78,0.975,78,0.975,78,0.975,80,0,0.975,0.9749019607843138,0.3769,0.4148
