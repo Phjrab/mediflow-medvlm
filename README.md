@@ -29,7 +29,7 @@ Python 3.10 이상이 필요하다.
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[dev]'
+python -m pip install -e '.[dev,kiosk]'
 pytest
 ```
 
