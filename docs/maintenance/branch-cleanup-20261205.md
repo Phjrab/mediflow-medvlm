@@ -2,6 +2,12 @@
 
 2026-12-05에 기본 브랜치와 작업 브랜치 8개를 확인했다. 원래 작업 이력은 그대로 두고 공개용 통합 스냅샷을 `main`의 단일 자식 커밋으로 검증하기로 했다. 원래 브랜치와 기존 초안 PR은 보존하며 아카이브 태그를 추가하지 않는다.
 
+## 최종 결과
+
+[PR #3](https://github.com/Phjrab/mediflow-medvlm/pull/3)은 `9d2bc9b`로 squash 병합됐다. 커밋의 부모는 이전 main `87df64d` 하나이고, 파일 트리는 검사를 통과한 `6b2eefe`와 동일하다. 원격에서 원래 작업 브랜치 8개와 초안 #2를 다시 확인했다. 새 PR의 임시 브랜치만 `archive/chore/sanitized-consolidation-20261205`로 백업하고 원격 태그가 `6b2eefe`인 것을 확인한 뒤 삭제했다. 제품 통합 전후의 원격 브랜치 수는 9개로 같다.
+
+Ubuntu Python 3.10·3.11·3.12에서 push와 PR의 검사 6개가 모두 통과했다. Python 3.10 PR 실행에서 1,503개 통과, 71개 건너뜀, 하위 검사 257개 통과를 확인했다. 별도 macOS 비교에서 정제 전과 정제 후 같은 45개 테스트가 실패했고 추가 실패는 없었다. 최종 `main`의 Git blob 329개를 점검해 정제 대상 값이 남지 않았음을 확인했다. 문맥이 다른 연구 캠페인 식별자 한 건은 아래 검증 근거에 따라 보존했다. [PR 검사](https://github.com/Phjrab/mediflow-medvlm/actions/runs/47531145292) · [push 검사](https://github.com/Phjrab/mediflow-medvlm/actions/runs/47531141450)
+
 | 브랜치 | 분류 | 조치 | 백업 태그 | 관련 PR | 근거 |
 |---|---|---|---|---|---|
 | `main` | BASE | 유지 | — | 통합 PR | 스냅샷의 부모 `87df64d` |
