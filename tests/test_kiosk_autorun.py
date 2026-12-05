@@ -172,7 +172,7 @@ def test_sigterm_becomes_child_sigint_and_waits_for_cleanup(flow, tmp_path):
         process.send_signal(signal.SIGTERM)
         process.communicate(timeout=10)
         assert process.returncode == 143
-        assert marker.with_suffix(".stopped").read_text() == str(signal.SIGINT)
+        assert int(marker.with_suffix(".stopped").read_text()) == signal.SIGINT
         with pytest.raises(ProcessLookupError):
             os.kill(child_pid, 0)
         state = json.loads((flow["root"] / "state.json").read_text())
