@@ -1,0 +1,881 @@
+{
+  "base_weight_bytes_rehashed": false,
+  "checks": [
+    "frozen protocol/file/input/reference/image digests",
+    "run/config/model revision and recorded native model identity",
+    "prediction run identity, exact schedule and artifact hashes",
+    "stored metrics match independent recomputation",
+    "selected adapter bytes and reload/selection receipts",
+    "same paired protocol/config/precision/generation"
+  ],
+  "errors": [],
+  "generated_at": "2026-10-26T21:45:55.750228+00:00",
+  "new_model_load_or_gpu_work": false,
+  "receipts": [
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/manifests/text-corpora-v2.json",
+      "kind": "text_corpus_manifest",
+      "sha256": "f8fda0b1fec25f59ff0726ac44c9febe072c03f9e7f7b533d22464ae8acd92a3"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/frozen/e7425f27baf64a0fb36dd4d9153424ad3b11709112a20c28d79f55811c1656a1/train.jsonl",
+      "kind": "text_corpus_train_file",
+      "sha256": "e7425f27baf64a0fb36dd4d9153424ad3b11709112a20c28d79f55811c1656a1"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/frozen/871b03ebc3a8c1c8ecbf7013babfa31e1af69e53aa3bd7eb0348a86704bb06c1/validation.jsonl",
+      "kind": "text_corpus_validation_file",
+      "sha256": "871b03ebc3a8c1c8ecbf7013babfa31e1af69e53aa3bd7eb0348a86704bb06c1"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/manifests/freeze-03714513944265854b7663d1725fafd2a6193b1a55a4d0a5acd06590c3e36aec.json",
+      "kind": "text_corpus_freeze_manifest",
+      "sha256": "f309a26d267044dfcf78f13bcf62e81fefd10488d1403db86562a8ce150de931"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/frozen/387f45412b6984bc0d195997ec6822b139e23c019df071b9a262c71147147dac/train.jsonl",
+      "kind": "text_corpus_train_file",
+      "sha256": "387f45412b6984bc0d195997ec6822b139e23c019df071b9a262c71147147dac"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/manifests/freeze-2b1e5b382209d8ccd1795a89c1afa6f403b7f518f582de1995fde634a3014ace.json",
+      "kind": "text_corpus_freeze_manifest",
+      "sha256": "eb17d6d07d02a69f8e4657b119cd173bce6e24e6bbe9ee17854fec59754d7f41"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/manifests/aihub_71875_qwen_token_audit-20261026.json",
+      "kind": "token_audit_path",
+      "sha256": "13e6033a88500b7808cfd6720ed09718882d1b5485f3bab1b8375b5a5c355794"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/manifests/semantic_kormed_v2/audit.json",
+      "kind": "semantic_audit_path",
+      "sha256": "51466ba5c39c00d6b46bc944b2cbb70f1cf2d7db045a74e00ab549e1cedac41e"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/manifests/text-corpus-selection-v2.json",
+      "kind": "selection_manifest_path",
+      "sha256": "36b18c2ae3d508583e43b162c877de99b3ce8b0aa6279e059b83f1a0528162ae"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/manifests/imports/86a5621608795d11ab317774d17ad63b1e3633fb62f80bfc35c84f9055af375d.json",
+      "kind": "source_import_path",
+      "sha256": "77146c937ab1608c64f4386334c79f7bb12c5c2c2837fee79f82dcbdfa2017a3"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/prepared/aihub_71875/9b5469c6b67bded6f9d4280eef95443d918780612d587aad6c432104b17d5767/audit.json",
+      "kind": "aihub_actual_source_audit",
+      "sha256": "10ef1c4316efb6e817351c000440f75548c367614937a61b2ed86383a54625a8"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/manifests/semantic_kormed_v2/audit.json",
+      "kind": "semantic_audit",
+      "sha256": "51466ba5c39c00d6b46bc944b2cbb70f1cf2d7db045a74e00ab549e1cedac41e"
+    },
+    {
+      "artifact": "reports/public_summary/v2/medmcqa_source.json",
+      "kind": "optional_medmcqa_source",
+      "sha256": "2435161370d93f3284fd60b672c3c5475347c893ed61f4d31772315094d1f9c2"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/manifests/input-status-20261026.json",
+      "kind": "input_availability_receipt",
+      "sha256": "b1172c8972b9e5b9ea9b7f370e85a04be39db4b00b2966c704458e1bd989de21"
+    },
+    {
+      "artifact": "docs/agent/HANDOFF.md",
+      "kind": "user_deferred_handoff",
+      "sha256": "98b477a4a1116e7fccd598e279760d425e6c9bba70d06788e524ea298694b6b2"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/plan.json",
+      "kind": "campaign_plan",
+      "sha256": "5081d49ac1e861732776a03ac53b93f070077ebb03b644a18f8843c9af4d2391"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/state.json",
+      "kind": "campaign_state_snapshot",
+      "sha256": "abb6780d3f795b3d6dd5a190ce99159f0cba0ed96413630837c60010f3a20e08"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/plan.json",
+      "kind": "campaign_plan",
+      "sha256": "878478927dbb446fb631f0ffbda84ceaccfa80f1f2bcecef6658b2a2aa5fda4a"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/state.json",
+      "kind": "campaign_state_snapshot",
+      "sha256": "0743bc78a2ffb999ab0605aff5ee3550d507ac78f038f8da330fa5d46a1dc78d"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/validation-decision.json",
+      "kind": "validation_only_decision_verified",
+      "sha256": "3f0276f2fe7da72dd2154b662c2ceb4015c98b611ce03bbc4e69d57e14483a87"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation128-base-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "670e5ace5c3279ee8033f29dd8034ff130724302e67d3b0b8c29c8ff75d56d51"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/protocols/validation-128.json",
+      "kind": "frozen_protocol_inputs_references_images_verified",
+      "sha256": "de79883b7d3fb648403fbf1be271ac6b238416dcd8971807be918584a4a4167e"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/runs/qwen35_2b-v1-20261023/config.json",
+      "kind": "evaluation_config_verified",
+      "sha256": "aa9f53d0c43fbb05ec96cdab400842f3e11a317f39a4c2e2bb9986927d067a11"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/runs/qwen35_2b-v1-20261023/manifest.json",
+      "kind": "native_model_recorded_training_identity",
+      "sha256": "e852dff7d4603bb7ecbac12e2250732c8436288f6de2821ce029aefeaa5cb00a"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation128-base-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "0ca71adc38f403af13b380b122fe0da3086aea062683f5d4ac38a2228069b060"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation128-base-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "995fddc5e4619308b7adc46e1daf9bca9f67174262f519a374fcf7b020caec94"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation128-tuned-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "2d4ec4aac3da05e0aba944edba2d5d7b55d8726e12788d563e06a5151fba4f38"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/runs/qwen35_2b-v1-20261023/selection.json",
+      "kind": "selected_adapter_link",
+      "sha256": "ca55dbe3242f0b328d6f527f35d31ee10e485bed45a5e47f201d865063f176b1"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation128-tuned-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "873a47f17b28c701ed105ea96cf6556a5205fb5d99f058b7739c867d6334e12d"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation128-tuned-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "dd60008cd6ac1940decb3ccd5fac6033cb87687272036b61cb359ea35f285613"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation256-base-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "f26612511a81bc5ff387f5eb91d496bab51818e76c5f440e7c0e48ed734f78d2"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/protocols/validation-256.json",
+      "kind": "frozen_protocol_inputs_references_images_verified",
+      "sha256": "4c79ae0402e58a4ec13391908b995ff587b60e849e7359dffe6b4de4772fe2db"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation256-base-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "9058a3c0cf3559240db49db045dab190c69654dd625d13e07f45ca1faa80632e"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation256-base-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "5fa281c3eec9a438f9a74262bab9c77a4c3296a616f5a426c83723765a16fbd6"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation256-tuned-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "4dead339170655e5f4d3ccf028cecfbd8c3a680a02baf061bae6bd6153790761"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation256-tuned-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "5b02c520cf465829b3d8ec67536300cf21fdf652607da1e51a4b92fadffb9533"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-validation256-tuned-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "5adfde10f96aac823bc1092febc702cf7569978295febf09fb945e11d524de2a"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-slake-base-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "cefb11f89ff20d96199cdda8fdad0d524fbe460e7c245f3ac4b9501d48636e00"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/protocols/slake-test.json",
+      "kind": "frozen_protocol_inputs_references_images_verified",
+      "sha256": "54db916f006d1343257c02e6e638b80673f13de1ac6b84fa4e7ee0334673486f"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-slake-base-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "67681d2f575d69890f23488f6691e38817d64825610f506d8913889f9b11163f"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-slake-base-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "28e31d9179e800c80b38b788b391a2cea6077e6548e8e073a5800a3d090bf35d"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-slake-tuned-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "c205090ad63b946429435d7e045fc2f6f5e67b6bb7f776379cecfd6c2d7b605b"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-slake-tuned-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "d7ecb6d31b35559f452cadc491e2fa4806e585ce544c1d4c3e883c5cc7da39cc"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-slake-tuned-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "3255323df4d3ac281e377e1b234ae7e3513aa4a300d46106184869af2b01c37e"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-vqarad-base-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "b25cd3242aa98947d0547234125f81a4bf2dcdcf58ded2707a602873b69bed33"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/protocols/vqarad-test.json",
+      "kind": "frozen_protocol_inputs_references_images_verified",
+      "sha256": "9e873ac5e318bebb86b5c12fe2a2d966f8c0600bdcbe75274ae236b7061881a1"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-vqarad-base-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "b02b1eff8af3824831d3d5f2cc374043aeb2ee512a830570e864c8ffa85162ae"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-vqarad-base-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "cd41385732285d8ec6e300bbca46c7c55fb2e9484e3f42f89a34305a7976c6ea"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-vqarad-tuned-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "66466718b2958130a05ad1c53a606cb6a52d23f2acbb8dee16ab53ea74d2959d"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-vqarad-tuned-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "e55964cf12d8aba390f017200acc3d0b0890a171a1b5340bbda6636dc7c3221a"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-vqarad-tuned-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "8f959e8a4d25f462558f05711bd24c2cf3324ae96b671c48e6020f17081aa294"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-noimage-base-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "eca62ecc2b0da0cc31f8993c83dc712d21fc10b56b078039552abcf1feb7af21"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/protocols/slake-no-image.json",
+      "kind": "frozen_protocol_inputs_references_images_verified",
+      "sha256": "32925c41d70e3e5e1ef2c3b7d572560812b8ed6c8c37a7e5e48da54e670b32c1"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-noimage-base-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "9d8309addeb157781359c254e13d02eca63b957aa55fae733dcf0d38cd201489"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-noimage-base-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "14e6dbdc81768bad131e49b0f177d1bc2af873cf0354d2c16bd4d7e95a95d89f"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-noimage-tuned-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "7aeb5b2b9725cd65b1d983a54178e9420714a61946a87fa7955da72176190502"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-noimage-tuned-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "dbd25c6e0375bfa30a2a5ca57744082ec747f512032dede80c62c63adb400c1f"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/qwen35_2b-noimage-tuned-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "791c2e7d4c94356ae7fd7b76e8f9d9af1e69629d7fbda2c802a5b7c33bac83fe"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation128-base-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "8223378a21719c9054a2834f1fc92d71879a715a2a2b8ad75748cabb64d9cf5c"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/runs/medgemma15_4b-v1-20261023/config.json",
+      "kind": "evaluation_config_verified",
+      "sha256": "3f45db9b7deb38ecab5004ad549679ba41b35a30cabcce0f4daf1225da2fddf1"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/runs/medgemma15_4b-v1-20261023/manifest.json",
+      "kind": "native_model_recorded_training_identity",
+      "sha256": "1b37ec52c501a2cfa843595f97fb1668b695aec57c9630d705a08d7e4cf35ff2"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation128-base-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "618b4ca761980fe9d9591e9237a661cc22f2aa68a0e1f6382eb67d33b15335f0"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation128-base-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "3f990e5582bae24bf10a8a905f298e762a73f4a27642aa636100720bba92db34"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation128-tuned-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "f573e31093d3e4bab1f8f085523ecfd83a900ddb71082f00c94696daac8d4240"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/runs/medgemma15_4b-v1-20261023/selection.json",
+      "kind": "selected_adapter_link",
+      "sha256": "41d3b1e5cf0733ce718e84b01719deaa7426403f43bfd52f9f6e7ab2656fc3ca"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation128-tuned-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "8fa4605e83b5b190a327143166001299ee75487d96e38fff8f4f287111041d02"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation128-tuned-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "25b20c470aef30d026a39bd283a67c29b987965421a8597fc1678dfcde08ce0a"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation256-base-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "8f69808b2691f5762f5ae5328e87a6d0a45454363f1fc8d44b7b8ecdb808dd73"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation256-base-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "3cc1058e99af36293fae691542bf5aaaedaee3fa894ef6fa06b1fc2814bafa5a"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation256-base-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "a4dd0fb29a9399b30b842c031e9641cbbe892eb22065e0ebc22a443ca9bfbf56"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation256-tuned-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "7e1a94f5b61b131fd6ac290540eee991f8e0885650fb8c8a26d3f6654523067c"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation256-tuned-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "7dcdcb06e25d308dd45ec3651276397ab4982dc7f2a8670344c735ac977188d4"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-validation256-tuned-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "6a840cb4b1a7543c921c7e775a8953ca04831576c18c9a7c21ce60222ebd5dd2"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-slake-base-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "71038359ac86ccb0f13fc8f7b5aa647d26db84c25aaad528cee1ed68da6babf3"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-slake-base-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "259015a5db27e5b5d33d1113cb132c9c833eae26bc8dcae1347845f5517c9d7a"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-slake-base-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "a60390d6e210941787a4d38bff925f44cd69cdcfe1ae1bcb7f7f96731fae10d5"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-slake-tuned-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "138b2bb11c4e64d684b897f9f9120a4937917267b5da005b451b8bd3f9874146"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-slake-tuned-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "071337d66a6f6215e2ef0e2e722028806b27097a7aa03754bc02ec0fbf73bb5a"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-slake-tuned-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "c50f58ed7aaf892719c86c2414d1b09bc5c7166f5dbd66c362f63af282d48ba0"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-vqarad-base-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "ed0fafe53b8b980d43a6e78e13db30318b888dfe954cae2b1ba7c06977f99164"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-vqarad-base-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "31c66835d0065540966b3239fc9089a14153afe880821d525e84c0508a255516"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-vqarad-base-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "8111a03ea7433213c53e027c0393f08d13e2c5386b17b7884d0efec9a359fa98"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-vqarad-tuned-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "6abbba9907afd885d4b79682d7518571bf299b28657286dcb662f16af7e13ca5"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-vqarad-tuned-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "e51649b81b8318d9da315218a5bef0bd8e6346dfd8888dc5d6f2cf7ac9a0d061"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-vqarad-tuned-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "0c5e222249cc8b673ccfcfd52da15b52606c54b7ab192f496eb024b34dbe74e8"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-noimage-base-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "21427f3cf3d9e44ba41e772909db36985d76b870411c6365d7b1886ca8078713"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-noimage-base-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "a98f31408e4c5ea18cedc99be629895c75d30c051a73f6f452d864403fd7b2c8"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-noimage-base-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "09469abac57955a42f4862d3737bc2cfd7ad6a6727a2cd2dfc0042964ed032f8"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-noimage-tuned-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "4f574614f9837c48c681b56b2eb2fba92434dbd8ebd2e20da6dde1c0316d52fa"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-noimage-tuned-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "71f3e0142c2a9b8209dcf9c7d9f541a59004f18123632383049bbf18030bad92"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/vqa/runs/medgemma15_4b-noimage-tuned-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "73ca2591bec98b654b6b1995e8a9d5ceac91daeaf165e75f580867abd37823c1"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-ko-smoke-v2-20261026/config.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "a94e9a51b422321aa67745f5d060ed256a4033a0bcb97033bf44f248a27c1145"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-ko-smoke-v2-20261026/manifest.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "a5786cc920ab3799688b2ab36a10a33f9eb6a37602cafbbbd1218be22b3b296d"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-ko-smoke-v2-20261026/selection.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "df8a725cb554a833fb025afbdb3c757f7610f37f2e2b7e3d1d65f491aefddff0"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-ko-smoke-v2-20261026/reload.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "3aeab9882217a96180e7d6513b93362864a54a300c417f1d022822e12899e07a"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-ko-full-v2-20261026/config.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "e0b24727d2ab583f71da0166ef82bd538fe7fd6532f0a4c0388f8bb6f60ba662"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-ko-full-v2-20261026/manifest.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "e7fff4071b831c6587eb612b3dc64d1ab5e7a1706662b11aa4f69ac5eabcdebb"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-ko-full-v2-20261026/selection.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "c8e6e10370d00773f67ea8b284d59c0a316c52adbe9be22476365ae7edce282f"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-ko-full-v2-20261026/reload.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "6c9a95f02b06435d47596c80144f6eaa871892f8cb55d4ba597b462ef8c30072"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-mix-smoke-v2-20261026/config.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "a86832ce649a37dc3a0baaea3449ab9482fb4ed42a573705fb133979261151d2"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-mix-smoke-v2-20261026/manifest.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "06bfd9a91ed5463e4f03c58742c675ac430c300b175b2bc2b5ceafd67017646b"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-mix-smoke-v2-20261026/selection.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "3a1b9aae8044f83412f08cc309284470f931b47d6e8f97014aa30575220ffbb7"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-mix-smoke-v2-20261026/reload.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "49dad059dbce78d23d45e218e85c8ba13ab7e042ca47a5a671a3db87d69738ff"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-mix-full-v2-20261026/config.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "e098d3aaaeb26e688237b093de2bd7efe23052a799b47190e417d1f28a4da863"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-mix-full-v2-20261026/manifest.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "f8d664c8923b2d4ff893ea05cc4a5dd6d52b8b33af8dc444947c3b6ff32a5c11"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-mix-full-v2-20261026/selection.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "f0c629ab05a21ac7323a34e366b53ce098dfaeb0b824dad9e4888faef6af8c37"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-mix-full-v2-20261026/reload.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "ed564f3080d3cc9f91b25aa79837bc4f0f237fe60286a5f4185975792d4852f8"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-ko-smoke-v2-20261026/config.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "bcb6d12d03277deb12b97dea581918b844edccdffdf4768a35cf2d78219256d3"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-ko-smoke-v2-20261026/manifest.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "24e4df2bf36fd4f9647c98682fe9fad986b5b56568ac6e3ef8e5f1f474c29f23"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-ko-smoke-v2-20261026/selection.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "5df5ccef564f650cfb1675cee7e02bf648a612331e3aa5bd129faaf703c15ac1"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-ko-smoke-v2-20261026/reload.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "175cdba3b4f236d7247291c30d43f4112821ca8140dd0bf572df29face8731fc"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-ko-full-v2-20261026/config.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "a29e70df32d8f3665a7c967525318b8c341cea1f46a3fe5dfadcd502e15bc1f2"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-ko-full-v2-20261026/manifest.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "c7ff90d0c13e14f4c8e7479448f033b361eb055a555e2c77aef1963065f8d8d6"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-ko-full-v2-20261026/selection.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "c24d314decf3473c38bf215875594457f6b0e92e8b30d99e18104c15e6e09ceb"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-ko-full-v2-20261026/reload.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "8c899b90df1d07e3af8447f5b666f0bfe8f95d399ee99464397d7e34f46b1fa9"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-mix-smoke-v2-20261026/config.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "d099cf0a5cb4b13e536aa0a9560604bf4c77a8c4bf6e87859999c3f0333fa3b8"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-mix-smoke-v2-20261026/manifest.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "6773af4d6270c6e968f4bfb1eca2d146158dc3aa4a6f2ca7d9ce58c73c437dd5"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-mix-smoke-v2-20261026/selection.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "cb009fabd32efcc5a4b36b33dbb508355f46abb3492224ca7126c16dce03e40d"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-mix-smoke-v2-20261026/reload.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "ae1ccbc020f41ef8f6950f5d2138c54395d123949ad882689e1e91d3fc09eabb"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-mix-full-v2-20261026/config.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "ec34d117f138182aeb6d5ffad6ccbee7b6c32a1ca0abcf9cd149e13f501f5c6b"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-mix-full-v2-20261026/manifest.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "304f75ff9e4b5c570d5fd0d616254fe8aaafb2e3eb2e1fb7f180fd7cbedd8fa1"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-mix-full-v2-20261026/selection.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "1c8eb66ec4536642b39ca1309aaa2d7fe907cbfdd2e8e2ae0bf948f1bc1534a8"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-mix-full-v2-20261026/reload.json",
+      "kind": "training_reload_artifact_verified",
+      "sha256": "402335eeec17b8f29023926103bd70d40adf507cc97b94b852a78d15df5c219c"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-base-text-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "e51cc45ce560baf386ad85a853940149d1964b5620536300cbb649824ccba674"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/text-test.json",
+      "kind": "frozen_protocol_inputs_references_images_verified",
+      "sha256": "6021bebccefc4923d90264263e213d0a3b568a6577f16169d9e080210ec9167f"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/configs/qwen3_17b-evaluation.json",
+      "kind": "evaluation_config_verified",
+      "sha256": "d73d24b3af043f1933dd1e2df7c5342bc7b0dbdf6a7e272fca961cdb74dbf15e"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/runs/qwen3_17b-v1-20261023/manifest.json",
+      "kind": "native_model_recorded_training_identity",
+      "sha256": "92d55c63393525bdd89d91fd0937eefbdd6f5031741a79c97aa62806315d79f5"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-base-text-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "e9328bf445737cf88d0d8472eabcb2d2ae24d1547692152bd5b74c629b2d2d3f"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-base-text-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "262186ed8f7f81c0690b508aca39ec5c836ff17186b2d1842e53739b2704f88e"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-en_v1-text-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "ab1017ca4b3d826cafe82fafbca101e058253425a9282ebb9d801cd19076afe6"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/runs/qwen3_17b-v1-20261023/selection.json",
+      "kind": "selected_adapter_link",
+      "sha256": "9836c49958caa259368a085ea3d3465cff68bf5934f04dad7e7fb75531e65776"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-en_v1-text-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "ec4a31d30ba506522537ae80bffeb7dfff304f720f695aaa43eb913a5d4aa9c7"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-en_v1-text-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "ff78918a2bb7915552a8d8100f710127b189902e5ea764a832ff86bb1e1f8c91"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-ko-text-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "53cfd20d3c9d193d79df5fb1f4f99aeff13a7fdb56fc68549a930cb1c0918082"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-ko-full-v2-20261026/selection.json",
+      "kind": "selected_adapter_link",
+      "sha256": "c8e6e10370d00773f67ea8b284d59c0a316c52adbe9be22476365ae7edce282f"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-ko-text-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "e050115e6b256d82d46be2d656c2afe70d65ec3d9ac03e410e59449edad5b7f9"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-ko-text-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "11f096fa5be2e35dfc6d1f9b865d1e262c865b50f893d6f37965b4006ce78f00"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-mix-text-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "68d7f56c124b9909527c9ad081aa906f66a7feac19118d3e057b432a63ed5e4b"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_17b-mix-full-v2-20261026/selection.json",
+      "kind": "selected_adapter_link",
+      "sha256": "f0c629ab05a21ac7323a34e366b53ce098dfaeb0b824dad9e4888faef6af8c37"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-mix-text-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "f81586d581e16eed100007a550290e89b051f24a06d81431c47eafb2cb77d761"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_17b-mix-text-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "23c308f0ecafa48e60b6dd09432d36ce0757ba13a0585199eb5fc992b7a1905d"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-base-text-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "67d5dca7f707a5c4466655f57f9d7da56df2795ebfe36628056340c80fcce8c0"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/configs/qwen3_4b-evaluation.json",
+      "kind": "evaluation_config_verified",
+      "sha256": "ed2338b42bd4ce936aa3378540bfd07f8d9f92572c589990ae0db0274998e1ab"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/runs/qwen3_4b-v1-20261023/manifest.json",
+      "kind": "native_model_recorded_training_identity",
+      "sha256": "73c49b5db027109bd99228db1aa8047051ce92c78c43d2820d3248ce2995ef7e"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-base-text-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "dff4c26369e044e42d14c75a0a91403708ef12eddb907301303518fdef4976d0"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-base-text-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "c9969431cb9e8e5258f9c522d89f7ee2c338510b8bd7a6db980c51c90d56fa83"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-en_v1-text-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "590314b613d8e893e5375493b3c838a7204853ad1ed07df9812fc3d963732eb3"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/runs/qwen3_4b-v1-20261023/selection.json",
+      "kind": "selected_adapter_link",
+      "sha256": "dc69a644203db232a3eaf63d713cd08a030626a46c7234f9c99487969aab353f"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-en_v1-text-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "3dbdede0be1001ea13fc1fd9b7b0b70cfa457a7554f41a239419ed0b7465f683"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-en_v1-text-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "b6ea426ba867a0fd5ceedaa8e2bf4e1b063aebada1e6ef05b815685b07ee9145"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-ko-text-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "4e8203b63cdfe264e5358bc5e3534f900d91a5761216cc5808d707d8604421fc"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-ko-full-v2-20261026/selection.json",
+      "kind": "selected_adapter_link",
+      "sha256": "c24d314decf3473c38bf215875594457f6b0e92e8b30d99e18104c15e6e09ceb"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-ko-text-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "0e6fdec6e405b18dad7069589698fd946a231e6cd3560ed064ad9670e0b93a77"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-ko-text-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "da8d65ac29e30c5cd2e37043e286ecebab739d293cd75289007dc1f7976e2953"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-mix-text-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "0d93fbf5154fde63fa54c54a79f9c0a805661125857ebbd75d679b2106f49cd8"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/runs/qwen3_4b-mix-full-v2-20261026/selection.json",
+      "kind": "selected_adapter_link",
+      "sha256": "1c8eb66ec4536642b39ca1309aaa2d7fe907cbfdd2e8e2ae0bf948f1bc1534a8"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-mix-text-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "a4658d4db95e42417dd51be775cabe19bb4f47579e6500e2770f38596f5fb51a"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/qwen3_4b-mix-text-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "6e43287348a04a30c1e533cd9d3062e65ff314b6236b22300f9670eeba184cc9"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/medgemma15_4b-base-text-v2-20261026/run_manifest.json",
+      "kind": "evaluation_manifest_snapshot",
+      "sha256": "ea99b090084a1cf9e7dda6a4f5c188e2a7adfca2ad2006808b73015c91c9b4de"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/configs/medgemma15_4b-evaluation.json",
+      "kind": "evaluation_config_verified",
+      "sha256": "50a9c21e08cbd4584068464d4694ea0c88c78a2b3a85ebf415e5809abc9108ba"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/medgemma15_4b-base-text-v2-20261026/predictions.jsonl",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "3d9b3f2fa85f393593bfb71af1f8ba8daec670091f9175bdcdd951c20030b631"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/evaluations/medgemma15_4b-base-text-v2-20261026/metrics.json",
+      "kind": "completed_evaluation_artifact_verified",
+      "sha256": "c146c3ce2b3f145540aabf4700f0f080e9be3ff68946c3d394a3fa2ebe75f577"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/review/plan.json",
+      "kind": "review_preparation_plan",
+      "sha256": "98317c72dabae548d48687e508df5a9baf56d43a6e651001c63ffb82550a3132"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/review/qwen3_17b-base-vs-ko/manifest.json",
+      "kind": "unscored_review_packet_verified",
+      "sha256": "12e662585b0a879b0beff28f43f2b6fc068b547b903f4b14c4b72b785733b1fc"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/review/qwen3_17b-base-vs-mix/manifest.json",
+      "kind": "unscored_review_packet_verified",
+      "sha256": "7c6d1a1cc702c35f897aaa75ab90b6b8903d31221e73fca51ddf0fc29b1180ec"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/review/qwen3_4b-base-vs-ko/manifest.json",
+      "kind": "unscored_review_packet_verified",
+      "sha256": "d08322031976231094d8e34dc7e0650cc775a2afcde92bd58ce3eb7795724aa3"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/review/qwen3_4b-base-vs-mix/manifest.json",
+      "kind": "unscored_review_packet_verified",
+      "sha256": "3f7f4455d53b00dcf40b16f7f52da63798e18f309905e09d63a13f9428967771"
+    },
+    {
+      "artifact": "reports/public_summary/v2/v1_reanalysis.json",
+      "kind": "v1_reanalysis_aggregate",
+      "sha256": "5d5424bf27a0386d62798dbaeb4d256ae07fa1deaf3c8a56ad2f90245f0c4552"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/text/medgemma-native-text-preflight.json",
+      "kind": "cpu_processor_preflight_not_gpu_inference",
+      "sha256": "9e8eca6bd55ec412902d97bc74984249713a086616c8e0a824ce97b9ad7835c3"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/v2/source_snapshots/590b304caad2231e4c4498d7f75502a3aedcb9cb88042f4e8e8c7d13fa89dc2a/receipt.json",
+      "kind": "frozen_v2_execution_sources_verified",
+      "sha256": "c9adeed25e7d730b64ea9efbd92a04fe74ca7d00a68f665aca66aa4ce593e1fb"
+    },
+    {
+      "artifact": "${MEDVLM_DATA_ROOT}/runtime/gpu_budget.json",
+      "kind": "readonly_usage_ledger_snapshot",
+      "sha256": "57462fda3b63a186172f8835f257a5e3e1175ea98c8c164a87e6baacbe9878f9"
+    },
+    {
+      "artifact": "reports/public_summary/run_summary.json",
+      "kind": "unchanged_v1_usage_baseline",
+      "sha256": "247d586b0efc21824ee28e5d4ffa104f09cfb0e24a48cf80f3a2211a0ee7e0ff"
+    }
+  ],
+  "schema_version": "medvlm.public-verification.v2",
+  "status": "PASS_FOR_COMPLETED_ARTIFACTS",
+  "v1_modified": false,
+  "verified_evaluation_count": 29,
+  "verified_training_reload_count": 8
+}

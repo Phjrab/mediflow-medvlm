@@ -1,0 +1,5 @@
+domain,name_ko,inventory,inventory_train_and_validation,teacher_predicted,scope_excluded,frozen_train,frozen_validation,threshold_excluded,duplicate_label_excluded,review_required_test
+eye,안구,2522,2522,2451,71,1895,482,32,42,0
+scalp,두피,12536,11284,12536,0,1044,133,10107,0,1252
+face,얼굴,4500,4100,4500,0,3553,458,89,0,400
+skin,피부,8949,8249,8949,0,6035,818,1396,0,700
