@@ -1,0 +1,421 @@
+{
+  "schema_version": "medvlm.orchestration-log.v1",
+  "date": "2026-11-14",
+  "main_model_changed": false,
+  "main_model_note": "No main-chat switching API used; native heartbeat model/effort fields are not exposed.",
+  "periodic_status_collector": "local Python supervisor, no model inference",
+  "entries": [
+    {
+      "task": "supervisor implementation and concurrency/recovery tests",
+      "agent": "agent-01",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "reason": "Durable detached execution, single queue ownership, persistent bounded recovery",
+      "status": "SUCCEEDED",
+      "task_failure_count": 0,
+      "result": "Implemented and focused CPU tests passed"
+    },
+    {
+      "task": "finite plan and native model preparation worker; preliminary engineering smoke wrapper",
+      "agent": "agent-02",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "reason": "Training pipeline implementation and immutable receipts",
+      "status": "SUCCEEDED",
+      "task_failure_count": 0,
+      "result": "Implemented and focused CPU tests passed"
+    },
+    {
+      "task": "native architecture, masking, selection and Jetson plan audit",
+      "agent": "agent-03",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "high",
+      "reason": "Multiple architecture hazards and scientific validity",
+      "status": "SUCCEEDED",
+      "task_failure_count": 0,
+      "result": "Initial architecture audit completed; three supervisor findings reviewed"
+    },
+    {
+      "task": "critical supervisor review",
+      "agent": "agent-03",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "high",
+      "reason": "Independent validation of concurrency, terminal barriers and completion claims",
+      "status": "SUCCEEDED",
+      "task_failure_count": 0,
+      "findings": [
+        "all-model success barrier",
+        "attempted pending dead-end",
+        "stale finalization receipt"
+      ],
+      "disposition": "terminal barriers corrected; pending exit handling and finalization binding hardened before launch"
+    },
+    {
+      "task": "repair noneditable installed-package CI source identity regression",
+      "agent": "agent-04",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "medium",
+      "reason": "Known file-layout error with direct traceback; bounded implementation fix while immutable worker continues",
+      "status": "SUCCEEDED",
+      "task_failure_count": 0,
+      "trigger_failure_count": 1,
+      "trigger_ci_run": 43557824314,
+      "result": "Noneditable wheel full suite 303 passed, 7 skipped, 23 subtests; five regression tests added; live snapshot and shared environment unchanged"
+    },
+    {
+      "task": "Diagnose repeated Qwen3.5 model preparation failure",
+      "agent": "agent-05",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "medium",
+      "reason": "Same deterministic preparation error after two allocated attempts; stronger model escalation before final recovery",
+      "status": "SUCCEEDED",
+      "task_failure_count": 0,
+      "trigger_failure_count": 2,
+      "result": "Pinned upstream revision valid; native safetensors shard filename rejected by narrow old allowlist. Six completed preparations retain valid artifact hashes. No retry authorized with unchanged source."
+    },
+    {
+      "task": "Fix Qwen3.5 native shard naming and precise preparation stages",
+      "agent": "agent-06",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "medium",
+      "model_evidence": "Explicit model/effort accepted by spawn_agent; no main-chat model switch",
+      "reason": "Bounded implementation fix with confirmed upstream layout",
+      "status": "SUCCEEDED",
+      "task_failure_count": 1,
+      "failure_note": "Initial test collection invoked without PYTHONPATH; corrected invocation succeeded. No campaign attempt consumed.",
+      "result": "35 focused CPU tests passed; existing path/index/size/LFS checks preserved. Root additionally verified pinned cached native config, tokenizer and processor locally without model/GPU load."
+    },
+    {
+      "task": "Audited source-only recovery registration and cumulative attempt preservation",
+      "agent": "agent-07",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "model_evidence": "Explicit model/effort accepted by spawn_agent",
+      "reason": "Single-owner durable queue change requires concurrency, identity and crash recovery reasoning",
+      "status": "SUCCEEDED",
+      "task_failure_count": 2,
+      "failure_notes": [
+        "Initial test collection without PYTHONPATH failed; invocation corrected.",
+        "Fixture copied stale Python bytecode; replaced with cache-free fixture snapshot. Same root cause also reproduced in root installed suite; Astra reviewed."
+      ],
+      "result": "67 focused supervisor tests passed; full noneditable suite subsequently passed. Old/new source bytes verified, exact two-attempt hold enforced, only cwd/source identities change, old attempts/counters/manifests retained."
+    },
+    {
+      "task": "Review final Qwen3.5 source-only recovery and bytecode cache preservation",
+      "agent": "agent-05",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "medium",
+      "reason": "Last allowed technical recovery and source identity invariants need independent stronger-model review",
+      "status": "SUCCEEDED",
+      "task_failure_count": 0,
+      "result": "Conditional approval of exact reviewed bytes after full installed tests, actual supervisor second-failure hold, preserved original snapshot, and cache-free git archive deployment. No runtime authorization or third attempt performed.",
+      "evidence_sha256": "27f612e492f2279d4569431a56ce674dabaea445e39e2de2985abed78a3bc1f6"
+    },
+    {
+      "task": "Diagnose repeated SmolVLM2 native processor ImportError and review bounded environment recovery",
+      "agent": "agent-08",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "medium",
+      "model_evidence": "Explicit model/effort accepted by spawn_agent; no independent runtime introspection or main model switch claimed",
+      "reason": "Two same-stage native preparation failures require stronger analysis before final technical recovery",
+      "trigger_failure_count": 2,
+      "task_failure_count": 0,
+      "status": "SUCCEEDED",
+      "result": "Identified missing mandatory num2words. Reviewed official package artifacts, additive environment diff with no existing package changes, native synthetic-image validation and preserved snapshots/attempts; approved one final recovery through supervisor.",
+      "analysis_sha256": "fdbd499f63a665bd92ceaef3372f918f42c46aaef0faa79626f53082e2ea0b36",
+      "review_sha256": "3d25ea2085eab6936a3e4a0fec86565200f6dddfa2b903aeb09340b5a4ec2359"
+    },
+    {
+      "task": "Bounded single-supervisor refinement of an unstarted gate into 10 native CPU preflights and 10 pending GPU smokes",
+      "agent": "agent-09",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "model_evidence": "Explicit model/effort accepted by spawn_agent; no main-chat switch claimed",
+      "reason": "Durable identity and cumulative-attempt invariants across a versioned queue change",
+      "status": "SUCCEEDED",
+      "task_failure_count": 0,
+      "result": "89 focused CPU tests passed, including isolated compatibility with the deployed coordinator; no live registration performed by agent."
+    },
+    {
+      "task": "Native decoder projection coverage and deterministic native template contracts",
+      "agent": "agent-10",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "model_evidence": "Explicit model/effort accepted by spawn_agent; no main-chat switch claimed",
+      "reason": "Architecture-aware pipeline implementation under previously audited native paths",
+      "status": "SUCCEEDED",
+      "task_failure_count": 1,
+      "result": "12 native CPU/meta tests passed; all 8 pinned model structure/template probes and 20 fixed-clock SmolLM3 semantic cases passed.",
+      "failure_note": "Initial SmolVLM native Assistant whitespace guard rejected valid rendering; corrected before registration. Final 8-model probe has zero failures.",
+      "evidence_sha256": "b12753c52c341298d91bd97527cebf73858557b3f2400b1a75678d23709cbbc0"
+    },
+    {
+      "task": "Independent local-only CPU/meta TRAIN eligibility worker",
+      "agent": "agent-11",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "model_evidence": "Explicit model/effort accepted by spawn_agent; no main-chat switch claimed",
+      "reason": "Immutable source/model/data receipts, full target masks, interruption recovery and per-cell isolation",
+      "status": "SUCCEEDED",
+      "task_failure_count": 0,
+      "result": "28 native focused tests passed; core 25 passed/3 optional skips. Actual cached T1/V4 engineering fixtures passed. No complete TRAIN scan or GPU run performed."
+    },
+    {
+      "task": "Independent scientific and runtime review of native preflight registration",
+      "agent": "agent-12",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "high",
+      "model_evidence": "Explicit model/effort accepted by spawn_agent; no main-chat switch claimed",
+      "reason": "Multiple architectures, data exclusion policy and preservation boundaries",
+      "status": "SUCCEEDED",
+      "task_failure_count": 0,
+      "result": "Read-only Astra review approved CPU-only registration conditional on final tests and immutable source. Fatal contract errors, complete target masks, label strata, crash-gap recovery and directory durability verified. GPU work remains pending.",
+      "evidence_sha256": "ff90480f1fe96abdead8da9689d7c6f1e4069f26d993ef3c01dd60390bc4dee1"
+    },
+    {
+      "task": "Pinned native NF4 loader and exact projection coverage",
+      "agent": "agent-13",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "model_evidence": "Explicit model and effort accepted by spawn_agent; no main chat model switch claimed",
+      "reason": "Architecture-aware training pipeline implementation",
+      "status": "SUCCEEDED",
+      "task_failure_count": 2,
+      "result": "Native CPU9passed/15subtests; core2passed/7optional-skipped. Real cached processor roundtrips and CPU PEFT gradients; no actual NF4/CUDA training executed.",
+      "failure_note": "Two unrelated command errors corrected: obsolete private inspection API and initial missing PYTHONPATH. No campaign attempt consumed."
+    },
+    {
+      "task": "Independent native 20-update smoke and fresh-process reload worker",
+      "agent": "agent-14",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "model_evidence": "Explicit model and effort accepted by spawn_agent; no main chat model switch claimed",
+      "reason": "Immutable GPU job implementation, tensor/mask integrity and durable private receipts",
+      "status": "SUCCEEDED",
+      "task_failure_count": 3,
+      "result": "Native29passed; core26passed/3optional-skipped. Actual CPU optimizer simulation20updates/320examples, real child-process reload with CPU seams and inherited lease tests. No real GPU run.",
+      "failure_notes": [
+        "Train hash validation moved before malformed JSON parsing",
+        "Torch2.14 accelerator graph probe in CPU fixture mocked explicitly",
+        "CUDNN version CUDA probe in CPU fixture mocked explicitly"
+      ]
+    },
+    {
+      "task": "Independent native GPU architecture and lifecycle review",
+      "agent": "agent-15",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "high",
+      "model_evidence": "Explicit model and effort accepted by spawn_agent; no main chat model switch claimed",
+      "reason": "Multiple native architectures, numerical parity, process leases and scientific scope",
+      "status": "SUCCEEDED",
+      "task_failure_count": 1,
+      "result": "SHA-bound final approval for source freeze and supervisor registration. Independent nativeCPU runtime9 and worker29tests passed; actual CUDA/NF4/10smoke success unverified.",
+      "evidence_sha256": "dc538f940574e39e8c76af3b782b7c351e9fbdcc8bdc0db00f394dfb747471b3",
+      "failure_note": "One independent worker CPU fixture initially hit torch2.14 accelerator probe despite CUDA masking; corrected fixture and final suite passed. No campaign attempt consumed."
+    },
+    {
+      "task": "Diagnose two actual native GPU target coverage failures and independently review correction",
+      "agent": "agent-16",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "high",
+      "reason": "Same failure twice requires stronger-model escalation; shared architecture path and immutable recovery need independent review",
+      "trigger_failure_count": 2,
+      "task_failure_count": 0,
+      "status": "SUCCEEDED",
+      "result": "Reproduced all10 pinned native configs with meta adapters; approved exact runtime/recovery hashes after native87pass1skip and installed598pass28skip32subtests. No GPU or campaign mutation by agent.",
+      "evidence_sha256": "991a3c1b61339811572f79a0fe79cb7e13c983f4a90af244e882a0c9e03f8ba1",
+      "model_evidence": "Explicit model/effort accepted by spawn_agent; no main-chat model switch claimed"
+    },
+    {
+      "task": "Correct PEFT minimized target selector validation without weakening exact physical coverage",
+      "agent": "agent-17",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "reason": "Architecture-aware GPU pipeline validation fix after confirmed root cause",
+      "trigger_failure_count": 2,
+      "task_failure_count": 2,
+      "failure_notes": [
+        "Initial test import lacked PYTHONPATH",
+        "Fixture layer count changed after config construction; factory layers parameter corrected layer_types"
+      ],
+      "status": "SUCCEEDED",
+      "result": "Native CPU11pass1optional-skip; >20 targets, saved adapter reload parity and missing/extra/vision/projector negatives. No GPU or campaign attempt.",
+      "model_evidence": "Explicit model/effort accepted by spawn_agent; no main-chat model switch claimed"
+    },
+    {
+      "task": "Audited source and immutable config rebinding for unstarted GPU jobs and held final recovery",
+      "agent": "agent-18",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "reason": "Single supervisor owns versioned queue registration, cumulative counters and preserved scientific identity",
+      "task_failure_count": 1,
+      "failure_notes": [
+        "First collection omitted PYTHONPATH; corrected invocation passed"
+      ],
+      "status": "SUCCEEDED",
+      "result": "Core231pass1skip and native76pass. Source filename inventory, strict non-source config equality, prior byte checks, live PID/lease guard and idempotency; no live campaign mutation by agent.",
+      "model_evidence": "Explicit model/effort accepted by spawn_agent; no main-chat model switch claimed"
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Gemma OOM and SmolVLM2 repeated failures architecture analysis",
+      "agent": "agent-19",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "high",
+      "reason": "Two actual failures per held cell; remaining last attempt needs evidence-based diagnosis",
+      "status": "CPU_VERIFIED_APPROVED",
+      "task_failure_count": 0,
+      "result": "Independent nativeCPU72passed1skip; approved four exact code/test hashes; no GPU-fit claim."
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Bounded exact Gemma loss and robust train/reload GPU lifecycle",
+      "agent": "agent-18",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "reason": "Pipeline implementation following actual Astra/high repeated-failure diagnosis",
+      "status": "CPU_VERIFIED_APPROVED",
+      "task_failure_count": 2,
+      "result": "Gemma worker native58passed/core39passed19skip. Two development failed runs (3 assertions) resolved; actual GPU recovery not executed."
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Native SmolVLM image-merger compatibility repair",
+      "agent": "agent-17",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "reason": "Confirmed native projected-token shape mismatch implementation",
+      "status": "CPU_VERIFIED_APPROVED",
+      "task_failure_count": 0,
+      "result": "SmolVLM merger native26passed1skip; exact image order and gradient verified."
+    },
+    {
+      "date": "2026-11-15",
+      "task": "recovery registration and preservation checks",
+      "actual_model": "local Python supervisor; main model not changed",
+      "actual_reasoning_effort": null,
+      "status": "REGISTERED_NOT_STARTED",
+      "result": "T1 plus5 final recoveries registered through supervisor. Baseline343files and all counters preserved; no extra tick. Initial T1 postcheck corrected appended audit-history expectation without repeating registration.",
+      "task_failure_count": 1,
+      "platform_constraint": {
+        "attempted_model": "gpt-6-astra",
+        "reasoning_effort": "high",
+        "task": "separate SmolVLM2 diagnosis",
+        "spawn_result": "agent thread limit reached",
+        "spawned": false,
+        "fallback": "existing actual Astra/high diagnostic agent takes both architecture diagnoses"
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Implement next unstarted CPU aggregate gate",
+      "agent": "agent-18",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "reason": "Pipeline evidence verification across native architectures and frozen run identities; independent research audit required.",
+      "status": "CPU_VERIFIED_APPROVED",
+      "task_failure_count": 0,
+      "result": "Two new files; focused50passed in Python3.10 and Python3.12; no campaign tick or GPU execution.",
+      "evidence_sha256": "2709d281ec3e6da28f950b5c1fae38ec6af55a1bad15040dc43786347c171292",
+      "model_evidence": "Existing agent reused with its actual explicitly selected model/effort; main chat model not changed."
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Independently audit cross-stage research evidence and exact gate bytes",
+      "agent": "agent-19",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "high",
+      "reason": "Pipeline evidence verification across native architectures and frozen run identities; independent research audit required.",
+      "status": "CPU_VERIFIED_APPROVED",
+      "task_failure_count": 0,
+      "result": "Independent50passed and3fault injections; real28prerequisite/10supported-cell audit4.490s with no torch import; approved exact source hashes.",
+      "evidence_sha256": "d26cc817271805951ea9a06be38655064821cfacf07c9fd0b38b376f98723fb5",
+      "model_evidence": "Existing agent reused with its actual explicitly selected model/effort; main chat model not changed."
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Native smoke milestone, noneditable verification and single-gate activation",
+      "actual_model": "local Python collector/supervisor; main model not changed",
+      "actual_reasoning_effort": null,
+      "task_failure_count": 0,
+      "status": "REGISTERED_NOT_STARTED",
+      "result": "10nativeGPUsmokes succeeded/22attempts/12failedattempts retained. Installed661passed47optional-skipped32subtests. Supervisor activated only CPU aggregate;500oldfiles and all counters preserved; no additionaltick."
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Implement common train freeze and exact one-pass plan",
+      "agent": "agent-18",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "reason": "Multi-model cohort and data leakage controls require pipeline implementation plus independent research review.",
+      "task_failure_count": 2,
+      "status": "CPU_VERIFIED_APPROVED",
+      "result": "Final core/native focused56 passed, including native with torch already imported; two development failures corrected. No campaign mutation or GPU execution.",
+      "evidence_sha256": "41ce2c07180ab120c47fffbf168f2bb58ccf7d074c0b575d5eb861b60691907e",
+      "model_evidence": "Existing agent reused with its actual selected model and effort; main chat model unchanged."
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Independently verify protection lineage, common cohort and execution plan",
+      "agent": "agent-19",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "high",
+      "reason": "Multi-model cohort and data leakage controls require pipeline implementation plus independent research review.",
+      "task_failure_count": 0,
+      "status": "CPU_VERIFIED_APPROVED",
+      "result": "Final native56 passed; actual read-only plan and all seed hashes matched; three overlap faults rejected; exact final code/test bytes approved.",
+      "evidence_sha256": "cfded2a6761c95516eacd72a56fc8e623522fadfe4b760a7d7871a57da8961ae",
+      "model_evidence": "Existing agent reused with its actual selected model and effort; main chat model unchanged."
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Implement exact first-seed full-pass worker and final reload",
+      "agent": "agent-18",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "reason": "Pipeline implementation and independent high-accuracy review before first full-pass medical training; existing agents reused.",
+      "status": "CPU_VERIFIED_REGISTERED_NOT_STARTED",
+      "task_failure_count": 3,
+      "result": "Native47/core43+4torchskip; frozen full-pass/partial-loss/final proof; three fixture-only development failures resolved.",
+      "evidence_sha256": "472833fae7aa5fe5adabaad8de4a6c392bca3b322189d6abcd61fcc8bf24e858",
+      "model_evidence": "Existing agent actual model/effort; main chat model unchanged."
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Implement single supervisor ten-cell refinement and terminal aggregate",
+      "agent": "agent-17",
+      "actual_model": "gpt-6.1-sol",
+      "actual_reasoning_effort": "high",
+      "reason": "Pipeline implementation and independent high-accuracy review before first full-pass medical training; existing agents reused.",
+      "status": "CPU_VERIFIED_REGISTERED_NOT_STARTED",
+      "task_failure_count": 1,
+      "result": "Final core/native71 each; source-only recovery, isolated terminal failure audit, no duplicate queue; one synthetic original-job-count fixture failure resolved.",
+      "evidence_sha256": "7763ccb3766072cceca970298975254244e02c72b7d8f8b23bbacfd4769c0b44",
+      "model_evidence": "Existing agent actual model/effort; main chat model unchanged."
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Independent main training architecture and preservation review",
+      "agent": "agent-19",
+      "actual_model": "gpt-6-astra",
+      "actual_reasoning_effort": "high",
+      "reason": "Pipeline implementation and independent high-accuracy review before first full-pass medical training; existing agents reused.",
+      "status": "CPU_VERIFIED_REGISTERED_NOT_STARTED",
+      "task_failure_count": 0,
+      "result": "Exact final185 native CPU tests and direct faults/parity passed; approved registration, actual main CUDA success unverified.",
+      "evidence_sha256": "9e4aee80d2f8de7cb9c23742e72bf81533d6ec352cb658ec9d29ceb1982f735a",
+      "model_evidence": "Existing agent actual model/effort; main chat model unchanged."
+    },
+    {
+      "date": "2026-11-15",
+      "task": "Local collection, installed verification and single first-seed registration",
+      "actual_model": "local Python collector/supervisor; main model not changed",
+      "actual_reasoning_effort": null,
+      "reason": "Use local deterministic checks for state and registration.",
+      "status": "REGISTERED_NOT_STARTED",
+      "task_failure_count": 2,
+      "result": "Two development verification failures resolved: collector field name and installed historical Git test. Broad830+52skip, final114+4skip. Registered10children+gate while preserving561files and42records; no additionaltick/GPU."
+    }
+  ],
+  "updated_at": "2026-11-14T23:01:49.870378+00:00"
+}
